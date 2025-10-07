@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)]()
 
 <div align="center">
-Hola, soy Julio Avantt! 
+Hola, soy Edinson Tique! 
 </div>
 <br>
 <p align="center">
